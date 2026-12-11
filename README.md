@@ -24,35 +24,35 @@ Ce qui est important pour ce public : Apprendre à faire des bonnes photos en jo
 
 - Catégorie et genre : Éducatif, casual, cozy, exploration
 - Plateforme(s) : Ordinateur, Console
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Vous êtes un amateur de photographie et vous souhaitez prendre des photos d'endroits que personne n'est jamais revenu vivant pour des raisons mystérieuses.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Jusqu'à ce que votre carte SD est remplie (15, vous devez revenir au village pour soit acheter une meilleure carte ou mettre vos photos dans votre ordinateur chez vous. Retourner explorer les zones dangereuses parce que vous n'avez pas pu prendre toutes les endroits en photo.
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir à prendre des belles photos de paysages, apprendre des vraies techniques de photographie en jouant à un jeu.
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Plus on avance dans les zones, plus c'est dangereux et difficile de prendre des photos sans mourir. Les techniques de photographie deviennent aussi plus avancé et complexe.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Objectif, condition de victoire, condition de défaite : Revenir au village sains et sauf avec des bonnes photos. Mourir par un ennemi ou un piège et perdre sa carte SD.
+    - Mécanique cœur : Prendre des photos en utilisant des vraies techniques de photographie comme avec une vraie caméra.
+    - Mécanique secondaire : Exposer vos photos dans votre musée et gagner de la popularité.
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Boucle (action → rétroaction → récompense) : Explorer des zones et prendre des photos -­> Accumuler un inventaire de belles photos qu'on peut vendre ou exposer dans notre musée -> Obtenir de l'argent pour améliorer ton équipement
+    - Phase 1 : Menu (transition : cinématique qui explique le contexte de l'histoire avant que le joueur se réveille dans sa maison)
+    - Phase 2 : Entrer dans le camion du guide (transition : petite animation qui montre le déplacement du camion vers la zone à explorer)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : Explorer plus loin dans les zones plus dangereuse et risquer sa carte SD avec les photos dedans.
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Photographe amateur, il veut devenir un meilleur photographe en apprenant les techniques du guide pendant ses expéditions dangereuses. Le lien est qu'on prend des photos pendant les expéditions et le guide nous apprend des vraies techniques de photographie professionnel.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des vraies techniques de photographie professionnel tout en les permettant de pratiquer leur passion pour la photographie dans un jeu vidéo. De plus, les joueurs pourront prendre des photos dans un autre univers fantastique qu'on ne retrouve pas dans la vraie vie.
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, permet de faire beaucoup plus de photo différentes et de bien pratiquer les concepts de photographie comme dans la vraie vie avec une 3e dimension.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
