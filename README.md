@@ -48,7 +48,7 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 
 ## 3. La direction artistique (moodboard)
 
-(snip-moodboard.jpg)
+![Moodboard](snip-moodboard.jpg)
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, permet de faire beaucoup plus de photo différentes et de bien pratiquer les concepts de photographie comme dans la vraie vie avec une 3e dimension.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance de plage ou île tropicale.
@@ -61,9 +61,9 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-(snip-ecran-principal.png)
-(snip-hud.png)
-(snip-menu.png)
+![Écran principale](snip-ecran-principal.png)
+![HUD](snip-hud.png)
+![Menu](snip-menu.png)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
