@@ -17,8 +17,8 @@ Ce qui est important pour ce public : Apprendre à faire des bonnes photos en jo
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Dave The Diver | Le style visuel pixel art | Peu de rejouabilité | Mécaniques complètement différentes |
-| Core Keeper | Le style visuel pixel art | L'histoire est plutôt laisser de côté | Histoire sera beaucoup plus mis de l'avant dans les objectifs du jeu |
+| Dave The Diver | Mécaniques uniques et très intéressante | Peu de rejouabilité | Le style visuel pixel art |
+| Core Keeper | Beaucoup de zones différentes à explorer | L'histoire est plutôt laisser de côté | Histoire sera beaucoup plus mis de l'avant dans les objectifs du jeu |
 
 ## 2. Le concept
 
@@ -53,11 +53,11 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 Insérez l'image ici
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, permet de faire beaucoup plus de photo différentes et de bien pratiquer les concepts de photographie comme dans la vraie vie avec une 3e dimension.
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance de plage ou île tropicale.
+    - Quel est le lien avec le projet? Je trouve que c'est une ambiance très intéressante pour prendre des belles photos.
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : "Tropical Drink" pour le titre et "Tropical Orange" pour l'interface.
+    - Quel est le lien avec le projet? C'est une typographie qui accentue l'ambience d'île tropicale, à mon avis.
+- Ambiance sonore et musique : Musique de fond relaxante et agréable. Ambience sonore d'une île tropicale.
 
 ## 4. La maquette
 
@@ -73,56 +73,56 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Trouver un ou des professionnels en photographie.
+- Tâche : Coopérer avec eux pour créer une série de leçon qu'on pourra intégrer dans le jeu.
+- Tâche : Penser ou même rédiger la trame narrative du jeu et son univers.
+- Intervenants : Professionnels en photographie, professionnels en rédaction d'univers de fiction.
+- Livrable de fin de phase : La planification et l'ordre des leçons de photographie par les professionnels ainsi que l'histoire du jeu en générale.
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Coder toutes les mécaniques du jeu.
+- Tâche : Créer et intégrer les zones de photos différentes dans le jeu.
+- Tâche : Créer et intégrer toutes les trames sonores et s'assurer qu'elles vont bien avec le jeu.
+- Intervenants : Programmeur, artistes 3D, animateur 3D, concepteur sonore.
+- Livrable de fin de phase : Le jeu complet comme prévu.
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Faire tester le jeu à plusieurs personnes.
+- Tâche : Ajuster le jeu selon les commentaires et les recommendations des testeurs.
+- Tâche : Corriger les bugs reportés.
+- Intervenants : Testeurs de jeux vidéo, toute l'équipe de production selon les besoins d'ajustement.
+- Livrable de fin de phase : Le produit final après les derniers ajustement.
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Ajuster le jeu selon les commentaires et les recommendations des joueurs.
+- Tâche : Corriger les bugs reportés.
+- Tâche : Commencer à planifier la sortie d'un DLC.
+- Intervenants : Les joueurs et toute l'équipe de production selon les besoins d'ajustement.
+- Livrable (ou mesure de succès) : Obtenir du feedback positif sur le jeu et faire du profit.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Ne pas pouvoir respecter les deadlines. (solution : Ne pas annoncer une date précise de lancement du jeu.)
+- Risque 2 : Ne pas pouvoir trouver un professionnel en photographie qui souhaite coopérer. (solution : Faire des recherches approfondies sur les techniques de photographie par nous mêmes.)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Le MVP de mon jeu |
+| 2 | Le jeu complet peaufiné et testé |
+| 3 | Un DLC du jeu, testé et peaufiné |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Influenceurs qui auront un early access au jeu. (pourquoi elle rejoint le public cible : Parce que selon moi c'est la meilleure façon de promouvoir n'importe quel jeu vidéo.)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : C'est un jeu avec comme mécanique principal la photographie en utilisant les mêmes techniques que des vrais professionnels.
+- Ce qui le distingue de la concurrence : Il n'y a pas vraiment de jeu similaire à celui là, à ce que je sache.
+- Pourquoi il pourrait attirer des contributeurs : Parce que c'est un jeu unique qui utilise un concept déjà prouver d'être amusant pour un certain public cible comme mécanique principal, la photographie.
 
 ## 8. Sources et crédits
 
