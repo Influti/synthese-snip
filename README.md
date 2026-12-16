@@ -112,9 +112,9 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 
 | Palier | Récompense |
 |---|---|
-| 1 | Le MVP de mon jeu |
-| 2 | Le jeu complet peaufiné et testé |
-| 3 | Un DLC du jeu, testé et peaufiné |
+| 10 000$ | Le MVP de mon jeu |
+| 200 000$ | Le jeu complet peaufiné et testé |
+| 250 000$ | Un DLC du jeu, testé et peaufiné |
 
 - Promotion de la campagne (1 stratégie) : La promotion par influence. Influenceurs qui auront un early access au jeu. (pourquoi elle rejoint le public cible : Parce que selon moi c'est la meilleure façon de promouvoir n'importe quel jeu vidéo.)
 
