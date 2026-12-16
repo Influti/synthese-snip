@@ -18,7 +18,7 @@ Ce qui est important pour ce public : Apprendre à faire des bonnes photos en jo
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
 | Dave The Diver | Mécaniques uniques et très intéressante | Peu de rejouabilité | Le style visuel pixel art |
-| Core Keeper | Beaucoup de zones différentes à explorer | L'histoire est plutôt laisser de côté | Histoire sera beaucoup plus mis de l'avant dans les objectifs du jeu |
+| Peak | Beaucoup de zones différentes à explorer | L'histoire est plutôt laisser de côté | Histoire sera beaucoup plus mis de l'avant dans les objectifs du jeu |
 
 ## 2. Le concept
 
@@ -28,8 +28,6 @@ Ce qui est important pour ce public : Apprendre à faire des bonnes photos en jo
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Jusqu'à ce que votre carte SD est remplie (15, vous devez revenir au village pour soit acheter une meilleure carte ou mettre vos photos dans votre ordinateur chez vous. Retourner explorer les zones dangereuses parce que vous n'avez pas pu prendre toutes les endroits en photo.
 
 ### Les éléments importants appliqués au projet
-
-<!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir à prendre des belles photos de paysages, apprendre des vraies techniques de photographie en jouant à un jeu.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Plus on avance dans les zones, plus c'est dangereux et difficile de prendre des photos sans mourir. Les techniques de photographie deviennent aussi plus avancé et complexe.
@@ -50,12 +48,12 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+(snip-moodboard.jpg)
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, permet de faire beaucoup plus de photo différentes et de bien pratiquer les concepts de photographie comme dans la vraie vie avec une 3e dimension.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance de plage ou île tropicale.
     - Quel est le lien avec le projet? Je trouve que c'est une ambiance très intéressante pour prendre des belles photos.
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : "Tropical Drink" pour le titre et "Tropical Orange" pour l'interface.
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : "Tropical Drink" pour le titre et "Pain de mie" pour l'interface.
     - Quel est le lien avec le projet? C'est une typographie qui accentue l'ambience d'île tropicale, à mon avis.
 - Ambiance sonore et musique : Musique de fond relaxante et agréable. Ambience sonore d'une île tropicale.
 
@@ -63,11 +61,13 @@ Insérez l'image ici
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+(snip-ecran-principal.png)
+(snip-hud.png)
+(snip-menu.png)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+(snip-diagramme-mecaniques.png)
 
 ## 5. Le plan de développement
 
@@ -116,7 +116,7 @@ Insérez l'image ici
 | 2 | Le jeu complet peaufiné et testé |
 | 3 | Un DLC du jeu, testé et peaufiné |
 
-- Promotion de la campagne (1 stratégie) : Influenceurs qui auront un early access au jeu. (pourquoi elle rejoint le public cible : Parce que selon moi c'est la meilleure façon de promouvoir n'importe quel jeu vidéo.)
+- Promotion de la campagne (1 stratégie) : La promotion par influence. Influenceurs qui auront un early access au jeu. (pourquoi elle rejoint le public cible : Parce que selon moi c'est la meilleure façon de promouvoir n'importe quel jeu vidéo.)
 
 ## 7. La conclusion
 
@@ -126,6 +126,11 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- « Moodboard SNIP », par Wilsen Chher
+- « Peak », par INSTANT GAMING, [Source](https://www.instant-gaming.com/en/19648-buy-peak-pc-steam/?srsltid=AY6E962DZG7UwgLAIwhC-zfxnirV7zF4AXK7gDbK2eZsnFpGTYJJBbPq#gallery-1)
+- « Peak Écran principal », par GAME UI DATABASE, [Source](https://www.gameuidatabase.com/gameData.php?id=2326&autoload=97216)
+- « Peak HUD », par GAME UI DATABASE, [Source](https://www.gameuidatabase.com/gameData.php?id=2326&autoload=97265)
+- « Peak Menu », par GAME UI DATABASE, [Source](https://www.gameuidatabase.com/gameData.php?id=2326&autoload=97224)
+- Contenu généré par IA : outil et version, requête utilisée : ChatGPT 6.3 Astra Extra High, "Based on this main menu image, I want you to create a menu for my photography game called "SNIP". I want you to use similar art style as what is shown in the image, but use the two fonts from my moodboard ("Titre" and "Interface"). Take inspiration from the color palette in the moodboard and keep in mind that my game mainly takes place in a tropical island."
+- Contenu généré par IA : outil et version, requête utilisée : ChatGPT 6.3 Astra Extra High, "Now do the same thing using the HUD image reference I sent you. Ignore the big overlay text, what's more important is the design of the HUD. You may change the background image to fit the theme of my game a little better if you see fit."
+- Contenu généré par IA : outil et version, requête utilisée : ChatGPT 6.3 Astra Extra High, "Now do the same thing using the Menu image reference I sent you. What's most important is the design of the Menu. You may change the background image to fit the theme of my game a little better if you see fit."
