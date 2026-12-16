@@ -9,7 +9,7 @@ Phrase choc : Explorer et apprendre à faire des photos à des endroits épousto
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Pour les gens qui aiment les jeux casual, cozy, exploration et pour les gens qui sont passionnés par la photographie. Pour les joueurs de 13 ans et plus, parce que certains concepts de la photographie peuvent être trop compliqué pour un plus jeune public.
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Pour les gens qui aiment les jeux casual, cozy, exploration et pour les gens qui sont passionnés par la photographie. Le jeu est recommandé aux  joueurs de 13 ans et plus, car certains concepts de la photographie peuvent être trop compliqué pour un plus jeune public.
 
 Ce qui est important pour ce public : Apprendre à faire des bonnes photos en jouant à un jeu.
 
