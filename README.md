@@ -1,6 +1,6 @@
 # SNIP
 
-Phrase choc : Explorer et apprendre à prendre des photos à des endroits époustouflants.
+Phrase choc : Explorer et apprendre à faire des photos à des endroits époustouflants.
 
 - Type de projet : jeu vidéo
 - Auteur : Wilsen Chher
