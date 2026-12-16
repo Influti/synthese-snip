@@ -67,7 +67,7 @@ Cela permet aux passionnés de la photographie à pratiquer ou à apprendre des 
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-(snip-diagramme-mecaniques.png)
+![Phases de jeu](snip-diagramme-mecaniques.png)
 
 ## 5. Le plan de développement
 
